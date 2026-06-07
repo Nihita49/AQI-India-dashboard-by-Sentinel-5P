@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+venv/
+.venv/
+
+# Large GeoTIFF files (too big for GitHub without LFS)
+*.tif
+*.tiff
+*_4326_tmp.tif
+AQI_India_clip.tif
+
+# Intermediate files
+AQI_overlay.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Keep these
+!assets/AQI_overlay.png
